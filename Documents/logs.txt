@@ -1,0 +1,3 @@
+[2026-01-18T08:11:26.582Z] [INFO] Starting file organization for: D:\cli-file-organizer
+[2026-01-18T08:11:26.595Z] [INFO] Found 4 items in folder
+[2026-01-18T08:11:26.596Z] [INFO] Created folder: Documents

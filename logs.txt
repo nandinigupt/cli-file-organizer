@@ -1,0 +1,21 @@
+[2026-01-18T08:11:26.597Z] [INFO] Moved logs.txt → Documents
+[2026-01-18T08:11:26.599Z] [WARN] Unsupported file type: package.json
+[2026-01-18T08:11:26.601Z] [WARN] Skipped directory: src
+[2026-01-18T08:11:26.602Z] [WARN] Skipped directory: web-ui
+[2026-01-18T08:11:26.603Z] [INFO] File organization completed successfully
+[2026-01-18T08:12:29.330Z] [INFO] Starting file organization for: D:\cli-file-organizer\web-ui
+[2026-01-18T08:12:29.351Z] [INFO] Found 13 items in folder
+[2026-01-18T08:12:29.352Z] [WARN] Skipped directory: .git
+[2026-01-18T08:12:29.352Z] [WARN] Unsupported file type: .gitignore
+[2026-01-18T08:12:29.353Z] [WARN] Skipped directory: .next
+[2026-01-18T08:12:29.353Z] [WARN] Unsupported file type: eslint.config.mjs
+[2026-01-18T08:12:29.358Z] [WARN] Unsupported file type: jsconfig.json
+[2026-01-18T08:12:29.359Z] [WARN] Unsupported file type: next.config.mjs
+[2026-01-18T08:12:29.359Z] [WARN] Skipped directory: node_modules
+[2026-01-18T08:12:29.361Z] [WARN] Unsupported file type: package-lock.json
+[2026-01-18T08:12:29.362Z] [WARN] Unsupported file type: package.json
+[2026-01-18T08:12:29.362Z] [WARN] Unsupported file type: postcss.config.mjs
+[2026-01-18T08:12:29.363Z] [WARN] Skipped directory: public
+[2026-01-18T08:12:29.363Z] [WARN] Unsupported file type: README.md
+[2026-01-18T08:12:29.364Z] [WARN] Skipped directory: src
+[2026-01-18T08:12:29.364Z] [INFO] File organization completed successfully
